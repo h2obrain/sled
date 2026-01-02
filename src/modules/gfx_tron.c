@@ -86,7 +86,7 @@ int init(int moduleno, char* argstr) {
 #define min(a,b) ((a>b)?b:a)
 static int player_ai(int p){
     int pos0 = positions[p];
-    if (pos0 < 0) return;
+    if (pos0 < 0) return 0;
     int v[4] = {100,100,100,100};
 
     // make a random direction preferences
